@@ -1,7 +1,7 @@
 Where's the steam, and where is the lever love?
 
-# How the system design expands nicely for fluid attachments
+# Fluid Expansion Capability
 
 # Steam Wand
 
-# Lever Espresso Machine
+# Lever Group Head
