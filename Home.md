@@ -1,1 +1,1 @@
-Welcome to the EspressoMachine wiki!
+Poke around info about the espresso machine at your pleasure.
